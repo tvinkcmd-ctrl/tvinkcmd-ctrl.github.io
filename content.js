@@ -43,6 +43,7 @@ window.SITE = {
   ],
   // НОВОСТИ: новую добавляй В НАЧАЛО списка. program = id программы.
   news: [
+    { date: "2026-12-18", program: "browser", title: "Useless Solutions 1.2.8", text: "Исправлены вылет с «either event handler is re-entrant» и запуск после сбоя WebView2 с ошибкой 0x8007139F." },
     { date: "2026-12-18", program: "browser", title: "Useless Solutions 1.2.7", text: "Новый логотип и иконка на прозрачном фоне, обновление ярлыков на рабочем столе и в панели задач." },
     { date: "2026-12-17", program: "browser", title: "Тестовая версия браузера доступна", text: "Первый публичный билд уже можно скачать и проверить. Буду рад фидбеку." },
     { date: "2026-12-17", program: "optimizer", title: "Вышел Optimizer 1.0.0", text: "В планах ещё больше твиков и готовые профили под конкретные игры." }
