@@ -6,6 +6,7 @@ a{color:inherit;text-decoration:none}
 header,main,footer{width:min(1080px,100% - 40px);margin-inline:auto}
 header,footer{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;padding:26px 0}
 .brand{font-weight:600}.brand b,h1 b{color:var(--pink);font-weight:600}
+.brand img{display:block;height:36px;width:auto}
 nav{display:flex;gap:28px;overflow-x:auto}
 nav a{color:var(--mute);padding-bottom:4px;border-bottom:1px solid transparent;white-space:nowrap;transition:.25s}
 nav a:hover,nav a[aria-current]{color:var(--text)}
