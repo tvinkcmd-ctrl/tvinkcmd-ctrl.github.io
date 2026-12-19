@@ -44,13 +44,13 @@ window.SITE = {
       id: "discord",
       name: "Discord",
       title: "Useless Discord",
-      lead: "Нативный клиент Discord на Rust от Useless Solutions. Без Electron и Chromium: быстрый старт, скромный расход памяти, автообновление одного exe и отчёты о вылетах напрямую в Discord.",
+      lead: "Нативный клиент Discord на Rust от Useless Solutions — оптимизированнее всех видов Discord-клиентов. Без Electron и Chromium: быстрый старт, минимум памяти, автообновление одного exe и отчёты о вылетах напрямую в Discord.",
       download: "https://github.com/tvinkcmd-ctrl/Useless-Solutions-discord-update/releases/latest/download/UselessDiscord.exe",
       // версия и список изменений подтягиваются из этого файла сами
       changelog: "https://raw.githubusercontent.com/tvinkcmd-ctrl/Useless-Solutions-discord-update/HEAD/CHANGELOG.md",
       facts: [["~100 МБ", "один exe без Electron"], ["0", "сторонней телеметрии"], ["6 ч", "интервал проверки обновлений"]],
       features: [
-        ["Легче обычного Discord", "Нативный Rust и egui вместо Electron/Chromium: меньше памяти, быстрый старт, mimalloc, сборка x86-64-v3, пауза отрисовки в трее и EcoQoS для свёрнутого окна."],
+        ["Оптимизированнее всех видов Discord", "Официальный клиент на Electron/Chromium, патчи поверх него и другие кастомные клиенты тяжелее по совокупности: Rust и egui без браузерного движка, mimalloc, сборка x86-64-v3, пауза отрисовки в трее, EcoQoS и один exe."],
         ["Автообновление", "Проверяет releases/latest в вашем репозитории, качает только exe и SHA-256, сверяет хеш и подменяет файл после выхода."],
         ["Краши и жалобы", "Паника или жалоба уходит ботом Useless в ваш Discord-вебхук: поток, backtrace, хвост лога и полный файл вложением. Без сети ждёт следующего запуска."],
         ["Голос и эфир", "RNNoise, DeepFilterNet3, AEC3, горячая смена WASAPI-устройств и демонстрация экрана Go Live."],
@@ -63,7 +63,7 @@ window.SITE = {
   ],
   // НОВОСТИ: новую добавляй В НАЧАЛО списка. program = id программы.
   news: [
-    { date: "2026-12-19", program: "discord", title: "Вышел Useless Discord 1.0.0", text: "Нативный клиент Discord на Rust: автообновление одного exe, отчёты о вылетах в ваш Discord, голос с DeepFilterNet3 и Rencord-плагины." },
+    { date: "2026-12-19", program: "discord", title: "Вышел Useless Discord 1.0.0", text: "Самый оптимизированный клиент Discord: нативный Rust без Electron, автообновление одного exe, отчёты о вылетах в ваш Discord, голос с DeepFilterNet3 и Rencord-плагины." },
     { date: "2026-12-18", program: "browser", title: "Useless Solutions 1.2.8", text: "Исправлены вылет с «either event handler is re-entrant» и запуск после сбоя WebView2 с ошибкой 0x8007139F." },
     { date: "2026-12-18", program: "browser", title: "Useless Solutions 1.2.7", text: "Новый логотип и иконка на прозрачном фоне, обновление ярлыков на рабочем столе и в панели задач." },
     { date: "2026-12-17", program: "browser", title: "Тестовая версия браузера доступна", text: "Первый публичный билд уже можно скачать и проверить. Буду рад фидбеку." },
