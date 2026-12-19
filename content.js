@@ -47,7 +47,7 @@ window.SITE = {
       lead: "Нативный клиент Discord на Rust от Useless Solutions — оптимизированнее всех видов Discord-клиентов. ~35 МБ RAM в простое, один процесс, ~102 МБ на диске и 0,15–0,25 с до окна. Без Electron и Chromium, с автообновлением одного exe, голосом с DeepFilterNet3 и Go Live.",
       download: "https://github.com/tvinkcmd-ctrl/Useless-Solutions-discord-update/releases/latest/download/UselessDiscord.exe",
       // версия и список изменений подтягиваются из этого файла сами
-      changelog: "https://raw.githubusercontent.com/tvinkcmd-ctrl/Useless-Solutions-discord-update/HEAD/CHANGELOG.md",
+      changelog: "https://raw.githubusercontent.com/tvinkcmd-ctrl/Useless-Solutions-discord-update/main/CHANGELOG.md?v=20261219c",
       facts: [["~102 МБ", "один exe — на 79% меньше 477 МБ официального клиента"], ["~35 МБ", "RAM в простое — на 88–94% меньше 300–600 МБ Electron-клиента"], ["0,15–0,25 с", "до окна — в десятки раз быстрее официального клиента"]],
       features: [
         ["Оптимизированнее всех видов Discord", "Один процесс и ~35 МБ RAM в простое против ~300–600 МБ и 6–10 процессов у официального Electron-клиента. На диске ~102 МБ против 477 МБ — на 79% меньше места, запуск окна 0,15–0,25 с. Патчи и моды работают поверх того же Electron, другие кастомные клиенты не дают такого запаса. Внутри: Rust и egui без браузерного движка, mimalloc, x86-64-v3, пауза отрисовки в трее и EcoQoS."],
