@@ -61,6 +61,7 @@ window.SITE = {
   ],
   // НОВОСТИ: новую добавляй В НАЧАЛО списка. program = id программы.
   news: [
+    { date: "2026-12-19", program: "browser", title: "Useless Solutions 1.2.9", text: "Liquid Glass с системным акрилом и размытием, аккуратная полоса вкладок, три вида часов на новой вкладке, защита кнопки WARP от повторных нажатий и новые оптимизации памяти WebView2." },
     { date: "2026-12-19", program: "discord", title: "Вышел Useless Discord 1.0.0", text: "Самый оптимизированный клиент Discord: нативный Rust без Electron, автообновление одного exe, голос с DeepFilterNet3 и Go Live, Rencord-плагины." },
     { date: "2026-12-18", program: "browser", title: "Useless Solutions 1.2.8", text: "Исправлены вылет с «either event handler is re-entrant» и запуск после сбоя WebView2 с ошибкой 0x8007139F." },
     { date: "2026-12-18", program: "browser", title: "Useless Solutions 1.2.7", text: "Новый логотип и иконка на прозрачном фоне, обновление ярлыков на рабочем столе и в панели задач." },
